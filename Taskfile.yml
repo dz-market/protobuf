@@ -13,9 +13,6 @@ vars:
     THIRD_PARTY_DIR: "{{.ROOT_DIR}}/third_party"
     MODULE: "proto"
 
-    DESCRIPTOR_DIR: "{{.ROOT_DIR}}/gen/descriptor"
-    DESCRIPTOR: "{{.DESCRIPTOR_DIR}}/marketplace.binpb"
-
 tasks:
     tools:
         desc: Install buf and protoc plugin into ./bin
@@ -148,32 +145,11 @@ tasks:
             -   task: gen:code
             - go mod tidy
 
-    gen:descriptor:
-        internal: true
-        cmds:
-            - mkdir -p "{{.DESCRIPTOR_DIR}}"
-            - >-
-                {{.BUF}} build {{.MODULE}}
-                --as-file-descriptor-set
-                --exclude-source-info
-                -o "{{.DESCRIPTOR}}"
-
-    gen:descriptor:image:
-        desc: "Generate contracts and build a local descriptor image"
-        cmds:
-            -   task: gen
-            - >-
-                docker build
-                --target descriptor
-                --tag marketplace-protobuf:local
-                {{.ROOT_DIR | shellQuote}}
-
     gen:code:
         internal: true
         cmds:
             - "{{.BUF}} generate {{.MODULE}}"
             -   task: swagger:normalize
-            -   task: gen:descriptor
 
     swagger:normalize:
         internal: true
@@ -197,12 +173,7 @@ tasks:
         vars:
             BASELINE: '{{.BASELINE | default "origin/main"}}'
         cmds:
-            - |
-                set -o pipefail
-                git show "{{.BASELINE}}:gen/descriptor/marketplace.binpb" |
-                    "{{.BUF}}" breaking "{{.MODULE}}" \
-                    --against '-#format=binpb' \
-                    --exclude-imports
+            - "{{.BUF}} breaking --against .git#ref={{.BASELINE}}"
 
     verify:
         desc: Check formatting, generated code and go packages
