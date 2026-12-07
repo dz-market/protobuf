@@ -133,9 +133,9 @@ const file_user_api_v1_types_proto_rawDesc = "" +
 	"\aProfile\x12K\n" +
 	"\auser_id\x18\x01 \x01(\tB2\x92A/2&ID of the user the profile belongs to.\xa2\x02\x04uuidR\x06userId\x12Y\n" +
 	"\n" +
-	"created_at\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampB\x1e\x92A\x1b2\x19When the user registered.R\tcreatedAtB\xa3\x01\n" +
+	"created_at\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampB\x1e\x92A\x1b2\x19When the user registered.R\tcreatedAtB\xa1\x01\n" +
 	"\x0fcom.user.api.v1B\n" +
-	"TypesProtoP\x01Z6github.com/dz-market/protobuf/gen/go/user/api/v1;apiv1\xa2\x02\x03UAX\xaa\x02\vUser.Api.V1\xca\x02\vUser\\Api\\V1\xe2\x02\x17User\\Api\\V1\\GPBMetadata\xea\x02\rUser::Api::V1b\beditionsp\xe9\az.protoc-gen-openapiv2/options/annotations.proto"
+	"TypesProtoZ6github.com/dz-market/protobuf/gen/go/user/api/v1;apiv1\xa2\x02\x03UAX\xaa\x02\vUser.Api.V1\xca\x02\vUser\\Api\\V1\xe2\x02\x17User\\Api\\V1\\GPBMetadata\xea\x02\rUser::Api::V1b\beditionsp\xe9\az.protoc-gen-openapiv2/options/annotations.proto"
 
 var file_user_api_v1_types_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
 var file_user_api_v1_types_proto_goTypes = []any{

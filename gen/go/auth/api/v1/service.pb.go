@@ -66,8 +66,8 @@ const file_auth_api_v1_service_proto_rawDesc = "" +
 	"\n" +
 	"\n" +
 	"\x06bearer\x12\x00\x82\xd3\xe4\x93\x02\x14:\x01*\"\x0f/v1/auth/logout\x12d\n" +
-	"\aGetJwks\x12\x1b.auth.api.v1.GetJwksRequest\x1a\x1c.auth.api.v1.GetJwksResponse\"\x1e\x82\xd3\xe4\x93\x02\x18\x12\x16/.well-known/jwks.json\x1a&\x92A#\x12!Credentials, tokens and sessions.B\xb4\x04\n" +
-	"\x0fcom.auth.api.v1B\fServiceProtoP\x01Z6github.com/dz-market/protobuf/gen/go/auth/api/v1;apiv1\xa2\x02\x03AAX\xaa\x02\vAuth.Api.V1\xca\x02\vAuth\\Api\\V1\xe2\x02\x17Auth\\Api\\V1\\GPBMetadata\xea\x02\rAuth::Api::V1\x92A\x8b\x03\x12\xab\x01\n" +
+	"\aGetJwks\x12\x1b.auth.api.v1.GetJwksRequest\x1a\x1c.auth.api.v1.GetJwksResponse\"\x1e\x82\xd3\xe4\x93\x02\x18\x12\x16/.well-known/jwks.json\x1a&\x92A#\x12!Credentials, tokens and sessions.B\xb2\x04\n" +
+	"\x0fcom.auth.api.v1B\fServiceProtoZ6github.com/dz-market/protobuf/gen/go/auth/api/v1;apiv1\xa2\x02\x03AAX\xaa\x02\vAuth.Api.V1\xca\x02\vAuth\\Api\\V1\xe2\x02\x17Auth\\Api\\V1\\GPBMetadata\xea\x02\rAuth::Api::V1\x92A\x8b\x03\x12\xab\x01\n" +
 	"\bAuth API\x12&Authentication and session management.\"2\n" +
 	"\tdz-market\x12%https://github.com/dz-market/protobuf*>\n" +
 	"\x03MIT\x127https://github.com/dz-market/protobuf/blob/main/LICENSE2\x031.0*\x02\x01\x022\x10application/json:\x10application/jsonR0\n" +

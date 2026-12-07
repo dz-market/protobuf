@@ -140,8 +140,8 @@ const file_user_api_v1_messages_proto_rawDesc = "" +
 	"\x1auser/api/v1/messages.proto\x12\vuser.api.v1\x1a\x17user/api/v1/types.proto\"\x0e\n" +
 	"\fGetMeRequest\"g\n" +
 	"\rGetMeResponse\x12V\n" +
-	"\aprofile\x18\x01 \x01(\v2\x14.user.api.v1.ProfileB&\x92A#2!The authenticated user's profile.R\aprofileB\xa6\x01\n" +
-	"\x0fcom.user.api.v1B\rMessagesProtoP\x01Z6github.com/dz-market/protobuf/gen/go/user/api/v1;apiv1\xa2\x02\x03UAX\xaa\x02\vUser.Api.V1\xca\x02\vUser\\Api\\V1\xe2\x02\x17User\\Api\\V1\\GPBMetadata\xea\x02\rUser::Api::V1b\beditionsp\xe9\az.protoc-gen-openapiv2/options/annotations.proto"
+	"\aprofile\x18\x01 \x01(\v2\x14.user.api.v1.ProfileB&\x92A#2!The authenticated user's profile.R\aprofileB\xa4\x01\n" +
+	"\x0fcom.user.api.v1B\rMessagesProtoZ6github.com/dz-market/protobuf/gen/go/user/api/v1;apiv1\xa2\x02\x03UAX\xaa\x02\vUser.Api.V1\xca\x02\vUser\\Api\\V1\xe2\x02\x17User\\Api\\V1\\GPBMetadata\xea\x02\rUser::Api::V1b\beditionsp\xe9\az.protoc-gen-openapiv2/options/annotations.proto"
 
 var file_user_api_v1_messages_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
 var file_user_api_v1_messages_proto_goTypes = []any{

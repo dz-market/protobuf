@@ -394,9 +394,9 @@ const file_auth_api_v1_types_proto_rawDesc = "" +
 	"\x03kid\x18\x03 \x01(\tR\x03kid\x12\x10\n" +
 	"\x03alg\x18\x04 \x01(\tR\x03alg\x12\f\n" +
 	"\x01n\x18\x05 \x01(\tR\x01n\x12\f\n" +
-	"\x01e\x18\x06 \x01(\tR\x01eB\xa3\x01\n" +
+	"\x01e\x18\x06 \x01(\tR\x01eB\xa1\x01\n" +
 	"\x0fcom.auth.api.v1B\n" +
-	"TypesProtoP\x01Z6github.com/dz-market/protobuf/gen/go/auth/api/v1;apiv1\xa2\x02\x03AAX\xaa\x02\vAuth.Api.V1\xca\x02\vAuth\\Api\\V1\xe2\x02\x17Auth\\Api\\V1\\GPBMetadata\xea\x02\rAuth::Api::V1b\beditionsp\xe9\az.protoc-gen-openapiv2/options/annotations.proto"
+	"TypesProtoZ6github.com/dz-market/protobuf/gen/go/auth/api/v1;apiv1\xa2\x02\x03AAX\xaa\x02\vAuth.Api.V1\xca\x02\vAuth\\Api\\V1\xe2\x02\x17Auth\\Api\\V1\\GPBMetadata\xea\x02\rAuth::Api::V1b\beditionsp\xe9\az.protoc-gen-openapiv2/options/annotations.proto"
 
 var file_auth_api_v1_types_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
 var file_auth_api_v1_types_proto_goTypes = []any{
