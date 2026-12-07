@@ -15,7 +15,7 @@ concurrency:
 jobs:
     publish:
         name: Publish descriptor
-        uses: dz-market/github-actions/.github/workflows/docker-publish.yml@v1
+        uses: dz-market/github-actions/.github/workflows/docker-publish.yml@v0
         with:
             target: descriptor
             platforms: linux/amd64,linux/arm64
