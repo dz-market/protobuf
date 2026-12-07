@@ -831,8 +831,8 @@ const file_auth_api_v1_messages_proto_rawDesc = "" +
 	"\x0eLogoutResponse\"\x10\n" +
 	"\x0eGetJwksRequest\"7\n" +
 	"\x0fGetJwksResponse\x12$\n" +
-	"\x04keys\x18\x01 \x03(\v2\x10.auth.api.v1.JwkR\x04keysB\xa6\x01\n" +
-	"\x0fcom.auth.api.v1B\rMessagesProtoP\x01Z6github.com/dz-market/protobuf/gen/go/auth/api/v1;apiv1\xa2\x02\x03AAX\xaa\x02\vAuth.Api.V1\xca\x02\vAuth\\Api\\V1\xe2\x02\x17Auth\\Api\\V1\\GPBMetadata\xea\x02\rAuth::Api::V1b\beditionsp\xe9\az\x1bbuf/validate/validate.protoz.protoc-gen-openapiv2/options/annotations.proto"
+	"\x04keys\x18\x01 \x03(\v2\x10.auth.api.v1.JwkR\x04keysB\xa4\x01\n" +
+	"\x0fcom.auth.api.v1B\rMessagesProtoZ6github.com/dz-market/protobuf/gen/go/auth/api/v1;apiv1\xa2\x02\x03AAX\xaa\x02\vAuth.Api.V1\xca\x02\vAuth\\Api\\V1\xe2\x02\x17Auth\\Api\\V1\\GPBMetadata\xea\x02\rAuth::Api::V1b\beditionsp\xe9\az\x1bbuf/validate/validate.protoz.protoc-gen-openapiv2/options/annotations.proto"
 
 var file_auth_api_v1_messages_proto_msgTypes = make([]protoimpl.MessageInfo, 10)
 var file_auth_api_v1_messages_proto_goTypes = []any{

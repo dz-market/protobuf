@@ -166,8 +166,8 @@ const file_auth_events_v1_user_registered_proto_rawDesc = "" +
 	"\x0eUserRegistered\x12\x19\n" +
 	"\bevent_id\x18\x01 \x01(\tR\aeventId\x12\x17\n" +
 	"\auser_id\x18\x02 \x01(\tR\x06userId\x12?\n" +
-	"\rregistered_at\x18\x03 \x01(\v2\x1a.google.protobuf.TimestampR\fregisteredAtB\xc1\x01\n" +
-	"\x12com.auth.events.v1B\x13UserRegisteredProtoP\x01Z<github.com/dz-market/protobuf/gen/go/auth/events/v1;eventsv1\xa2\x02\x03AEX\xaa\x02\x0eAuth.Events.V1\xca\x02\x0eAuth\\Events\\V1\xe2\x02\x1aAuth\\Events\\V1\\GPBMetadata\xea\x02\x10Auth::Events::V1b\beditionsp\xe9\a"
+	"\rregistered_at\x18\x03 \x01(\v2\x1a.google.protobuf.TimestampR\fregisteredAtB\xbf\x01\n" +
+	"\x12com.auth.events.v1B\x13UserRegisteredProtoZ<github.com/dz-market/protobuf/gen/go/auth/events/v1;eventsv1\xa2\x02\x03AEX\xaa\x02\x0eAuth.Events.V1\xca\x02\x0eAuth\\Events\\V1\xe2\x02\x1aAuth\\Events\\V1\\GPBMetadata\xea\x02\x10Auth::Events::V1b\beditionsp\xe9\a"
 
 var file_auth_events_v1_user_registered_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
 var file_auth_events_v1_user_registered_proto_goTypes = []any{

@@ -1,20 +1,17 @@
 version: "3"
 
 vars:
-    BUF_VERSION: "v1.72.0"
+    BUF_VERSION: "v1.76.0"
     PROTOC_GEN_GO_VERSION: "v1.36.12"
     PROTOC_GEN_GO_GRPC_VERSION: "v1.6.2"
-    GRPC_GATEWAY_VERSION: "v2.30.0"
-    PROTOVALIDATE_VERSION: "v1.2.2"
+    GRPC_GATEWAY_VERSION: "v2.34.0"
+    PROTOVALIDATE_VERSION: "v1.3.0"
     GOOGLEAPIS_COMMIT: "64aa30b277168edd20efee0c9ceb4ca01248931d"
 
     BIN_DIR: "{{.ROOT_DIR}}/bin"
     BUF: "{{.BIN_DIR}}/buf"
     THIRD_PARTY_DIR: "{{.ROOT_DIR}}/third_party"
     MODULE: "proto"
-
-    DESCRIPTOR_DIR: "{{.ROOT_DIR}}/gen/descriptor"
-    DESCRIPTOR: "{{.DESCRIPTOR_DIR}}/marketplace.binpb"
 
 tasks:
     tools:
@@ -38,6 +35,12 @@ tasks:
                     NAME: protoc-gen-go-grpc
                     VERSION: "{{.PROTOC_GEN_GO_GRPC_VERSION}}"
                     PKG: "google.golang.org/grpc/cmd/protoc-gen-go-grpc"
+
+            -   task: tools:install
+                vars:
+                    NAME: protoc-gen-grpc-gateway
+                    VERSION: "{{.GRPC_GATEWAY_VERSION}}"
+                    PKG: "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-grpc-gateway"
 
             -   task: tools:install
                 vars:
@@ -142,32 +145,11 @@ tasks:
             -   task: gen:code
             - go mod tidy
 
-    gen:descriptor:
-        internal: true
-        cmds:
-            - mkdir -p "{{.DESCRIPTOR_DIR}}"
-            - >-
-                {{.BUF}} build {{.MODULE}}
-                --as-file-descriptor-set
-                --exclude-source-info
-                -o "{{.DESCRIPTOR}}"
-
-    gen:descriptor:image:
-        desc: "Generate contracts and build a local descriptor image"
-        cmds:
-            -   task: gen
-            - >-
-                docker build
-                --target descriptor
-                --tag marketplace-protobuf:local
-                {{.ROOT_DIR | shellQuote}}
-
     gen:code:
         internal: true
         cmds:
             - "{{.BUF}} generate {{.MODULE}}"
             -   task: swagger:normalize
-            -   task: gen:descriptor
 
     swagger:normalize:
         internal: true
@@ -191,12 +173,7 @@ tasks:
         vars:
             BASELINE: '{{.BASELINE | default "origin/main"}}'
         cmds:
-            - |
-                set -o pipefail
-                git show "{{.BASELINE}}:gen/descriptor/marketplace.binpb" |
-                    "{{.BUF}}" breaking "{{.MODULE}}" \
-                    --against '-#format=binpb' \
-                    --exclude-imports
+            - "{{.BUF}} breaking --against .git#ref={{.BASELINE}}"
 
     verify:
         desc: Check formatting, generated code and go packages

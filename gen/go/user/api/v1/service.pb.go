@@ -38,8 +38,8 @@ const file_user_api_v1_service_proto_rawDesc = "" +
 	"\x14\x1a\x12.google.rpc.Statusb\f\n" +
 	"\n" +
 	"\n" +
-	"\x06bearer\x12\x00\x82\xd3\xe4\x93\x02\x0e\x12\f/v1/users/me\x1a\"\x92A\x1f\x12\x1dAuthenticated user resources.B\xbc\x04\n" +
-	"\x0fcom.user.api.v1B\fServiceProtoP\x01Z6github.com/dz-market/protobuf/gen/go/user/api/v1;apiv1\xa2\x02\x03UAX\xaa\x02\vUser.Api.V1\xca\x02\vUser\\Api\\V1\xe2\x02\x17User\\Api\\V1\\GPBMetadata\xea\x02\rUser::Api::V1\x92A\x93\x03\x12\xb3\x01\n" +
+	"\x06bearer\x12\x00\x82\xd3\xe4\x93\x02\x0e\x12\f/v1/users/me\x1a\"\x92A\x1f\x12\x1dAuthenticated user resources.B\xba\x04\n" +
+	"\x0fcom.user.api.v1B\fServiceProtoZ6github.com/dz-market/protobuf/gen/go/user/api/v1;apiv1\xa2\x02\x03UAX\xaa\x02\vUser.Api.V1\xca\x02\vUser\\Api\\V1\xe2\x02\x17User\\Api\\V1\\GPBMetadata\xea\x02\rUser::Api::V1\x92A\x93\x03\x12\xb3\x01\n" +
 	"\bUser API\x12.API for managing and accessing user resources.\"2\n" +
 	"\tdz-market\x12%https://github.com/dz-market/protobuf*>\n" +
 	"\x03MIT\x127https://github.com/dz-market/protobuf/blob/main/LICENSE2\x031.0*\x02\x01\x022\x10application/json:\x10application/jsonR0\n" +
