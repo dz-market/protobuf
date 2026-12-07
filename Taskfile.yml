@@ -41,6 +41,12 @@ tasks:
 
             -   task: tools:install
                 vars:
+                    NAME: protoc-gen-grpc-gateway
+                    VERSION: "{{.GRPC_GATEWAY_VERSION}}"
+                    PKG: "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-grpc-gateway"
+
+            -   task: tools:install
+                vars:
                     NAME: protoc-gen-openapiv2
                     VERSION: "{{.GRPC_GATEWAY_VERSION}}"
                     PKG: "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2"
