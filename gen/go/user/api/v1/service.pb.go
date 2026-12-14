@@ -24,12 +24,9 @@ var File_user_api_v1_service_proto protoreflect.FileDescriptor
 
 const file_user_api_v1_service_proto_rawDesc = "" +
 	"\n" +
-	"\x19user/api/v1/service.proto\x12\vuser.api.v1\x1a\x1auser/api/v1/messages.proto2\x9c\x03\n" +
-	"\vUserService\x12\xe8\x02\n" +
-	"\x05GetMe\x12\x19.user.api.v1.GetMeRequest\x1a\x1a.user.api.v1.GetMeResponse\"\xa7\x02\x92A\x8f\x02\x12$Get the authenticated user's profileJJ\n" +
-	"\x03200\x12C\n" +
-	"!The authenticated user's profile.\x12\x1e\n" +
-	"\x1c\x1a\x1a.user.api.v1.GetMeResponseJJ\n" +
+	"\x19user/api/v1/service.proto\x12\vuser.api.v1\x1a\x1auser/api/v1/messages.proto2\xd0\x02\n" +
+	"\vUserService\x12\x9c\x02\n" +
+	"\x05GetMe\x12\x19.user.api.v1.GetMeRequest\x1a\x1a.user.api.v1.GetMeResponse\"\xdb\x01\x92A\xc3\x01\x12$Get the authenticated user's profileJJ\n" +
 	"\x03401\x12C\n" +
 	")Missing, expired or invalid access token.\x12\x16\n" +
 	"\x14\x1a\x12.google.rpc.StatusJA\n" +
