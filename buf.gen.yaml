@@ -26,6 +26,10 @@ plugins:
         opt:
             - paths=source_relative
 
+    -   local: bin/protoc-gen-gateway-registry
+        out: gen/go
+        strategy: all
+
     -   local: bin/protoc-gen-openapiv2
         out: gen/openapiv2
         opt:
