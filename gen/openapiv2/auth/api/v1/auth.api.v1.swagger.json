@@ -35,6 +35,12 @@
         "summary": "GetJwks returns the public keys that verify access tokens.",
         "operationId": "AuthService_GetJwks",
         "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1GetJwksResponse"
+            }
+          },
           "500": {
             "description": "Internal error.",
             "schema": {
@@ -53,7 +59,7 @@
         "operationId": "AuthService_Login",
         "responses": {
           "200": {
-            "description": "Token pair issued, a new session started.",
+            "description": "A successful response.",
             "schema": {
               "$ref": "#/definitions/v1LoginResponse"
             }
@@ -99,7 +105,7 @@
         "operationId": "AuthService_Logout",
         "responses": {
           "200": {
-            "description": "Session revoked.",
+            "description": "A successful response.",
             "schema": {
               "$ref": "#/definitions/v1LogoutResponse"
             }
@@ -144,7 +150,7 @@
         "operationId": "AuthService_Refresh",
         "responses": {
           "200": {
-            "description": "New token pair issued, the old one is spent.",
+            "description": "A successful response.",
             "schema": {
               "$ref": "#/definitions/v1RefreshResponse"
             }
@@ -189,8 +195,8 @@
         "summary": "Register a new account",
         "operationId": "AuthService_Register",
         "responses": {
-          "201": {
-            "description": "Account created, token pair issued.",
+          "200": {
+            "description": "A successful response.",
             "schema": {
               "$ref": "#/definitions/v1RegisterResponse"
             }

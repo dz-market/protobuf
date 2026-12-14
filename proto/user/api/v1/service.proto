@@ -67,15 +67,6 @@ service UserService {
         }
       }
       responses: {
-        key: "200"
-        value: {
-          description: "The authenticated user's profile."
-          schema: {
-            json_schema: {ref: ".user.api.v1.GetMeResponse"}
-          }
-        }
-      }
-      responses: {
         key: "401"
         value: {
           description: "Missing, expired or invalid access token."

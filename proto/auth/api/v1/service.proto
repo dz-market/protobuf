@@ -63,15 +63,6 @@ service AuthService {
     option (grpc.gateway.protoc_gen_openapiv2.options.openapiv2_operation) = {
       summary: "Register a new account"
       responses: {
-        key: "201"
-        value: {
-          description: "Account created, token pair issued."
-          schema: {
-            json_schema: {ref: ".auth.api.v1.RegisterResponse"}
-          }
-        }
-      }
-      responses: {
         key: "400"
         value: {
           description: "Validation failed."
@@ -100,15 +91,6 @@ service AuthService {
     };
     option (grpc.gateway.protoc_gen_openapiv2.options.openapiv2_operation) = {
       summary: "Sign in"
-      responses: {
-        key: "200"
-        value: {
-          description: "Token pair issued, a new session started."
-          schema: {
-            json_schema: {ref: ".auth.api.v1.LoginResponse"}
-          }
-        }
-      }
       responses: {
         key: "400"
         value: {
@@ -139,15 +121,6 @@ service AuthService {
     };
     option (grpc.gateway.protoc_gen_openapiv2.options.openapiv2_operation) = {
       summary: "Exchange a refresh token for a new pair"
-      responses: {
-        key: "200"
-        value: {
-          description: "New token pair issued, the old one is spent."
-          schema: {
-            json_schema: {ref: ".auth.api.v1.RefreshResponse"}
-          }
-        }
-      }
       responses: {
         key: "400"
         value: {
@@ -181,15 +154,6 @@ service AuthService {
         security_requirement: {
           key: "bearer"
           value: {}
-        }
-      }
-      responses: {
-        key: "200"
-        value: {
-          description: "Session revoked."
-          schema: {
-            json_schema: {ref: ".auth.api.v1.LogoutResponse"}
-          }
         }
       }
       responses: {
