@@ -48,6 +48,8 @@ tasks:
                     VERSION: "{{.GRPC_GATEWAY_VERSION}}"
                     PKG: "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2"
 
+            -   task: tools:build:gateway-registry
+
     tools:install:
         internal: true
         label: "tools:install {{.NAME}}@{{.VERSION}}"
@@ -61,6 +63,15 @@ tasks:
             - mkdir -p "{{.BIN_DIR}}"
             - GOBIN="{{.BIN_DIR}}" go install "{{.PKG}}@{{.VERSION}}"
             - printf '%s\n' "{{.VERSION}}" > "{{.BIN_DIR}}/.{{.NAME}}.version"
+
+    tools:build:gateway-registry:
+        internal: true
+        cmds:
+            - mkdir -p "{{.BIN_DIR}}"
+            - >-
+                go build
+                -o "{{.BIN_DIR}}/protoc-gen-gateway-registry"
+                ./cmd/protoc-gen-gateway-registry
 
     vendor:
         desc: Download missing or outdated third-party schemas
