@@ -33,10 +33,21 @@ jobs:
                 with:
                     repo-token: '${{ secrets.GITHUB_TOKEN }}'
 
-            -   uses: actions/cache@v6
+            -   name: Cache protobuf tools
+                uses: actions/cache@v6
                 with:
                     path: bin
                     key: proto-tools-${{ hashFiles('Taskfile.yml') }}
+                    restore-keys: |
+                        proto-tools-
+
+            -   name: Cache third-party schemas
+                uses: actions/cache@v6
+                with:
+                    path: third_party
+                    key: proto-vendor-${{ hashFiles('Taskfile.yml') }}
+                    restore-keys: |
+                        proto-vendor-
 
             -   name: Verify contracts and generated code
                 run: task verify

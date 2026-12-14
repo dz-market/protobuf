@@ -170,10 +170,22 @@ tasks:
     breaking:
         desc: "Check for breaking changes: task breaking [BASELINE=<git ref>]"
         deps: [tools, vendor]
-        vars:
-            BASELINE: '{{.BASELINE | default "origin/main"}}'
+        env:
+            BASELINE_REF: '{{.BASELINE | default "origin/main"}}'
         cmds:
-            - "{{.BUF}} breaking --against .git#ref={{.BASELINE}}"
+            - |
+                set -eu -o pipefail
+
+                ref=$(git rev-parse --verify --end-of-options "$BASELINE_REF^{commit}")
+                tmp=$(mktemp -d)
+                trap 'rm -rf "$tmp"' EXIT
+
+                git archive "$ref" buf.yaml Taskfile.yml proto | tar -xf - -C "$tmp"
+
+                cp -R "{{.THIRD_PARTY_DIR}}" "$tmp/third_party"
+                task --dir "$tmp" vendor
+
+                "{{.BUF}}" breaking --against "$tmp"
 
     verify:
         desc: Check formatting, generated code and go packages
