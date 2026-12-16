@@ -23,7 +23,6 @@ var methods = map[string]string{
 	v1.AuthService_Login_FullMethodName:    "auth.api.v1.AuthService",
 	v1.AuthService_Refresh_FullMethodName:  "auth.api.v1.AuthService",
 	v1.AuthService_Logout_FullMethodName:   "auth.api.v1.AuthService",
-	v1.AuthService_GetJwks_FullMethodName:  "auth.api.v1.AuthService",
 	v11.UserService_GetMe_FullMethodName:   "user.api.v1.UserService",
 }
 
