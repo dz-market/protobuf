@@ -18,8 +18,23 @@ var registry = map[string]RegisterFunc{
 	"user.api.v1.UserService": v11.RegisterUserServiceHandler,
 }
 
+var methods = map[string]string{
+	v1.AuthService_Register_FullMethodName: "auth.api.v1.AuthService",
+	v1.AuthService_Login_FullMethodName:    "auth.api.v1.AuthService",
+	v1.AuthService_Refresh_FullMethodName:  "auth.api.v1.AuthService",
+	v1.AuthService_Logout_FullMethodName:   "auth.api.v1.AuthService",
+	v1.AuthService_GetJwks_FullMethodName:  "auth.api.v1.AuthService",
+	v11.UserService_GetMe_FullMethodName:   "user.api.v1.UserService",
+}
+
 // Lookup returns the registration function for a fully qualified protobuf service name.
 func Lookup(name string) (RegisterFunc, bool) {
 	register, ok := registry[name]
 	return register, ok
+}
+
+// LookupMethod returns the service name for an HTTP-exposed RPC method.
+func LookupMethod(method string) (string, bool) {
+	service, ok := methods[method]
+	return service, ok
 }
